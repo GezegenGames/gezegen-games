@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pofuduk Ai — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 36px auto; padding: 0 20px; line-height: 1.65; color: #2a2026; background: #fff8f2; }
+    h1, h2 { color: #1f141b; }
+    h1 { margin-top: 0; }
+    .card { background: #ffffff; border-radius: 16px; padding: 28px; box-shadow: 0 4px 18px rgba(42,32,38,0.06); margin-bottom: 24px; border: 1px solid #f0dfd5; }
+    .muted { color: #6e5d66; font-size: 0.92rem; }
+    .badge { display: inline-block; background: #ffe4d6; color: #9a3412; padding: 3px 10px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; margin-bottom: 10px; }
+    a { color: #c44d2b; }
+    code { background: #f7ece6; padding: 2px 6px; border-radius: 6px; font-size: 0.9em; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Türkçe</span>
+    <h1>Pofuduk Ai — Gizlilik Politikası</h1>
+    <p class="muted">Son güncelleme: 3 Aralık 2026 &bull; Geliştirici: Pizza Dijital &bull; Paket Adı: <code>com.gezegen.pofudukai</code></p>
+
+    <h2>1. Genel Bakış</h2>
+    <p><strong>Pofuduk Ai</strong> ("Uygulama"), telefon ekranınızda gezinebilen, oynayabilen ve sizinle sohbet edebilen yapay zekâ destekli bir sanal dost uygulamasıdır. Gizliliğinize saygı duyuyoruz. Uygulamanın kendi merkezi sunucusu <strong>yoktur</strong>; reklam, analitik veya üçüncü taraf takip SDK'sı <strong>içermez</strong> ve verileriniz hiçbir şekilde satılmaz.</p>
+
+    <h2>2. Cihaz İçi Çalışma ve Yapay Zekâ</h2>
+    <ul>
+      <li><strong>Varsayılan çevrimdışı mod:</strong> Dahili yanıt motoru ve isteğe bağlı cihaz içi yapay zekâ modelleri (Gemma 4 E2B, Qwen3, Qwen2.5 — Apache 2.0, LiteRT-LM) tamamen telefonunuzda çalışır. Sohbetleriniz cihazınızdan çıkmaz.</li>
+      <li><strong>Model indirme:</strong> Cihaz içi bir yapay zekâ modeli indirmeyi seçerseniz model dosyası doğrudan <code>huggingface.co</code> üzerinden indirilir ve SHA-256 ile doğrulanır. Bu istekte kullanıcı sohbet verisi gönderilmez.</li>
+      <li><strong>İsteğe bağlı Bulut Yapay Zekâ (Kendi API Anahtarınız):</strong> Ayarlar'dan kendi API anahtarınızı girerek Google Gemini, OpenAI, NVIDIA NIM veya özel OpenAI uyumlu bir sunucu bağlamayı seçerseniz, yalnızca o anda gönderdiğiniz sohbet mesajı, dostun kişilik özeti ve kısa sohbet geçmişi doğrudan seçtiğiniz sağlayıcıya HTTPS üzerinden iletilir. Bu veriler ilgili sağlayıcının kendi gizlilik politikasına tabidir.</li>
+      <li><strong>API anahtarı güvenliği:</strong> Girdiğiniz bulut API anahtarları Android Keystore (AES-256-GCM) ile şifrelenerek yalnızca cihazınızda saklanır; geliştiriciye gönderilmez ve Google Auto Backup / cihaz aktarımından hariç tutulur.</li>
+    </ul>
+
+    <h2>3. Mikrofon ve Sesli Dinleme İzni</h2>
+    <p><code>RECORD_AUDIO</code> izni yalnızca kullanıcı dostuna çift tıkladığında veya mikrofon (🎤) butonuna bastığında ön planda sesli komut/sohbet almak için kullanılır. <strong>Arka planda asla dinleme yapılmaz</strong> ve konuşma biter bitmez mikrofon kapatılır. Cihazınızda çevrimdışı ses tanıma paketi yoksa, ses girdisi metne dönüştürülmek üzere Android sistem konuşma tanıma servisine (genellikle Google) geçici olarak iletilebilir; uygulama kendi sunucusunda ses kaydı saklamaz.</p>
+
+    <h2>4. Ekran Üstü Gösterim ve Bildirim İzinleri</h2>
+    <ul>
+      <li><code>SYSTEM_ALERT_WINDOW</code> ve <code>FOREGROUND_SERVICE_SPECIAL_USE</code>: Sanal dostunuzun ekranınızda süzülmesi ve yan menü tutamacıyla tek dokunuşla yönetilmesi için kullanılır.</li>
+      <li><code>POST_NOTIFICATIONS</code>: Ön plan servisinin aktif olduğunu gösteren standart Android bildirimi için kullanılır.</li>
+      <li><code>RECEIVE_BOOT_COMPLETED</code>: Kullanıcı uygulamadan çıkış yapmadıysa ve Ayarlar'dan açık bıraktıysa telefon yeniden başladığında dostu geri getirmek için kullanılır.</li>
+    </ul>
+
+    <h2>5. Uygulama İçi Satın Almalar (Google Play Billing)</h2>
+    <p>Tek seferlik <strong>Pofuduk Pro</strong> (<code>pofuduk_pro_lifetime</code>) yükseltmesi tamamen <strong>Google Play Faturalandırma (Billing)</strong> altyapısı üzerinden işlenir. Ödeme veya kart bilgileriniz tarafımızca görülmez ve saklanmaz; Google Play satın alma geçmişi yalnızca Pro yetkinizi doğrulamak ve geri yüklemek için sorgulanır.</p>
+
+    <h2>6. Yerel Veri Depolama ve Silme</h2>
+    <p>Sohbet geçmişiniz (<code>pofuduk_chats_v1.json</code>), şifreli API anahtarlarınız (<code>pofuduk_secrets_v1.enc</code>) ve indirdiğiniz yapay zekâ modelleri yalnızca cihazınızda tutulur ve bulut yedeklemesinden hariçtir. Tüm yerel verilerinizi dilediğiniz zaman uygulama içindeki sohbet temizleme seçeneğiyle, Android Ayarlar &gt; Uygulamalar &gt; Pofuduk Ai &gt; Depolama &gt; Verileri Temizle adımıyla veya uygulamayı kaldırarak kalıcı olarak silebilirsiniz.</p>
+
+    <h2>7. Çocukların Gizliliği</h2>
+    <p>Uygulama genel kullanıcı kitlesine yöneliktir ve 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz.</p>
+
+    <h2>8. İletişim</h2>
+    <p>Gizlilik politikamız veya verilerinizle ilgili her türlü soru için bize ulaşabilirsiniz: <a href="mailto:pizzadijital@gmail.com">pizzadijital@gmail.com</a></p>
+  </div>
+
+  <div class="card">
+    <span class="badge">English</span>
+    <h1>Pofuduk Ai — Privacy Policy</h1>
+    <p class="muted">Last updated: December 3, 2026 &bull; Developer: Pizza Dijital &bull; Package Name: <code>com.gezegen.pofudukai</code></p>
+
+    <h2>1. Overview</h2>
+    <p><strong>Pofuduk Ai</strong> ("the App") is an AI-powered floating virtual pet buddy for Android. We respect your privacy. The App has <strong>no backend servers of its own</strong>, contains <strong>no ads, analytics, or third-party tracking SDKs</strong>, and never sells your data.</p>
+
+    <h2>2. On-Device Processing &amp; AI Features</h2>
+    <ul>
+      <li><strong>Offline-first by default:</strong> Built-in buddy replies and optional on-device AI models (Gemma 4 E2B, Qwen3, Qwen2.5 — Apache 2.0 via LiteRT-LM) run 100% locally on your phone. Your conversations never leave your device.</li>
+      <li><strong>Model downloads:</strong> If you choose to download an on-device AI model, the file is fetched directly from <code>huggingface.co</code> and verified via SHA-256. No personal chat content is sent.</li>
+      <li><strong>Optional Cloud AI (Bring Your Own Key):</strong> If you explicitly enter your own API key to connect Google Gemini, OpenAI, NVIDIA NIM, or a custom OpenAI-compatible endpoint, your chat message, pet persona prompt, and recent conversation history are sent over HTTPS directly to the provider you selected, subject to that provider's privacy policy.</li>
+      <li><strong>API key protection:</strong> Cloud API keys you enter are encrypted on-device using Android Keystore (AES-256-GCM), are never sent to the developer, and are excluded from Google Auto Backup and device-to-device transfers.</li>
+    </ul>
+
+    <h2>3. Microphone &amp; Voice Input</h2>
+    <p>The <code>RECORD_AUDIO</code> permission is used solely when you double-tap your buddy or tap the microphone (🎤) button to open foreground voice listening. <strong>The microphone is never active in the background</strong> and closes immediately after speech ends. When offline speech recognition is unavailable on your device, audio may be processed ephemerally by Android's system speech recognition service (typically Google). The App does not record or store audio files on any developer server.</p>
+
+    <h2>4. Screen Overlay &amp; Notification Permissions</h2>
+    <ul>
+      <li><code>SYSTEM_ALERT_WINDOW</code> and <code>FOREGROUND_SERVICE_SPECIAL_USE</code>: Used to display your floating virtual pet on screen and provide quick one-tap controls via the side handle.</li>
+      <li><code>POST_NOTIFICATIONS</code>: Displays the required Android foreground service notification while your buddy is active.</li>
+      <li><code>RECEIVE_BOOT_COMPLETED</code>: Optionally restores your floating buddy after device reboot if you did not exit the app and kept auto-start enabled in Settings.</li>
+    </ul>
+
+    <h2>5. In-App Purchases (Google Play Billing)</h2>
+    <p>The optional one-time <strong>Pofuduk Pro</strong> (<code>pofuduk_pro_lifetime</code>) upgrade is processed exclusively through <strong>Google Play Billing</strong>. We never see or store your payment or card details; purchase status is queried solely to unlock and restore your Pro entitlement.</p>
+
+    <h2>6. Local Storage &amp; Data Deletion</h2>
+    <p>Your chat history (<code>pofuduk_chats_v1.json</code>), encrypted API keys (<code>pofuduk_secrets_v1.enc</code>), and downloaded AI models remain strictly on your device and are excluded from cloud backups. You can permanently delete all data at any time by clearing chat history inside the App, clearing App storage in Android Settings, or uninstalling the App.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>The App is intended for a general audience and does not knowingly collect personal information from children under 13.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at: <a href="mailto:pizzadijital@gmail.com">pizzadijital@gmail.com</a></p>
+  </div>
+</body>
+</html>
